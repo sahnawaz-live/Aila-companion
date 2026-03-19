@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Kotlin / Gradle
+.gradle/
+build/
+local.properties
+*.iml
+
+# iOS
+mobile/iosApp/iosApp.xcodeproj/xcuserdata/
+mobile/iosApp/iosApp.xcodeproj/project.xcworkspace/xcuserdata/
+DerivedData/
+*.xcworkspace/xcuserdata/
+
+# Android
+mobile/androidApp/build/
+mobile/shared/build/
+
+# IDE
+.idea/
+*.swp
+.DS_Store
+
+# APK / IPA
+*.apk
+*.ipa
