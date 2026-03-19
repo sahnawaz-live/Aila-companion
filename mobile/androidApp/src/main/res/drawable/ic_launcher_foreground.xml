@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Key icon representing digital keys/wallet -->
+    <!-- Centered within the 108x108 adaptive icon safe zone (66x66 centered area) -->
+
+    <!-- Key head (circular ring) -->
+    <path
+        android:fillColor="#1A73E8"
+        android:pathData="M54,28
+            C47.37,28 42,33.37 42,40
+            C42,44.97 44.84,49.26 49,51.17
+            L49,56
+            L43,56
+            L43,62
+            L49,62
+            L49,68
+            L43,68
+            L43,74
+            L49,74
+            L49,80
+            L59,80
+            L59,51.17
+            C63.16,49.26 66,44.97 66,40
+            C66,33.37 60.63,28 54,28
+            Z
+            M54,44
+            C51.79,44 50,42.21 50,40
+            C50,37.79 51.79,36 54,36
+            C56.21,36 58,37.79 58,40
+            C58,42.21 56.21,44 54,44
+            Z" />
+</vector>
