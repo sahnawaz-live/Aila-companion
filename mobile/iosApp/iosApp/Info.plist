@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Aila Companion</string>
+	<key>CFBundleName</key>
+	<string>Aila Companion</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+
+	<!-- NFC -->
+	<key>NFCReaderUsageDescription</key>
+	<string>Aila Companion uses NFC to unlock doors and validate access passes by tapping your phone.</string>
+	<key>com.apple.developer.nfc.readersession.iso7816.select-identifiers</key>
+	<array>
+		<string>F0414952414B4559</string>
+	</array>
+
+	<!-- Bluetooth -->
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Aila Companion uses Bluetooth to communicate with nearby access control devices for proximity-based unlocking.</string>
+	<key>NSBluetoothPeripheralUsageDescription</key>
+	<string>Aila Companion uses Bluetooth to connect to nearby access control devices.</string>
+
+	<!-- Camera (QR scanning) -->
+	<key>NSCameraUsageDescription</key>
+	<string>Aila Companion uses the camera to scan QR codes for device pairing and access verification.</string>
+
+	<!-- App Transport Security: Allow localhost for development -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+
+	<!-- Supported interface orientations -->
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+</dict>
+</plist>
